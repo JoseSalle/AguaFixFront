@@ -3,6 +3,11 @@
 Página web (Vite + React) para que los ciudadanos reporten fugas de agua. Consume la API de
 AguaFix publicada con el dominio de No-IP.
 
+## Integrantes
+
+- José Alberto Vargas Chavez
+- César Alberto Cázares Chaván
+
 ## Funciones
 - Registro e inicio de sesión.
 - Crear un reporte con foto (se envía como `multipart/form-data` en el campo `photo`; la API la
